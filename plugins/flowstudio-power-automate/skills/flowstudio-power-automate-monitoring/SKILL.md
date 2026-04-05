@@ -126,7 +126,8 @@ Direct array. Filters: `monitor` (bool), `rule_notify_onfail` (bool),
 ]
 ```
 
-> `id` format: `envId.flowId`. Split on first `.` to get the flow UUID.
+> `id` format: `Default-<envGuid>.<flowGuid>`. Split on first `.` to get
+> `environmentName` and `flowName`.
 >
 > `triggerUrl` and `tags` are optional. Some entries are sparse (just `id` +
 > `monitor`) — skip entries without `displayName`.

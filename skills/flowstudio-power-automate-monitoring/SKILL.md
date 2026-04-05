@@ -110,7 +110,7 @@ Direct array. Filters: `monitor` (bool), `rule_notify_onfail` (bool),
 ```json
 [
   {
-    "id": "Default-26e65220-....0f368466-...",
+    "id": "Default-<envGuid>.<flowGuid>",
     "displayName": "Stripe subscription updated",
     "state": "Started",
     "triggerType": "Request",
@@ -160,7 +160,7 @@ Aggregated stats over a time window (default: last 7 days).
 
 ```json
 {
-  "flowKey": "Default-26e65220-....0f368466-...",
+  "flowKey": "Default-<envGuid>.<flowGuid>",
   "windowStart": null,
   "windowEnd": null,
   "totalRuns": 82,
@@ -190,7 +190,7 @@ Parameters: `startTime`, `endTime`, `status` (array: `["Failed"]`,
 
 ```json
 {
-  "flowKey": "Default-26e65220-....0f368466-...",
+  "flowKey": "Default-<envGuid>.<flowGuid>",
   "displayName": "Stripe subscription updated",
   "triggerType": "Request",
   "triggerKind": "Http",
